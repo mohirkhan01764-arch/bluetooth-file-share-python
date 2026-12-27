@@ -1,0 +1,4 @@
+# No third-party dependencies: bt_share.py uses only the Python 3.10+ standard library.
+# Real Bluetooth needs Linux + BlueZ (bluetoothctl); the --tcp test mode works anywhere.
+
+
